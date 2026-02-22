@@ -1,0 +1,67 @@
+name: Build and Release Flutter App
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master, develop ]
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            build-target: apk
+            output-name: argho.apk
+          - os: macos-latest
+            build-target: ios
+            output-name: argho.ipa
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.22.0'
+          cache: true
+
+      - name: Get dependencies
+        run: flutter pub get
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Build APK (Android)
+        if: matrix.build-target == 'apk'
+        run: flutter build apk --release
+
+      - name: Build IPA (iOS)
+        if: matrix.build-target == 'ios'
+        run: flutter build ipa --release
+
+      - name: Upload APK artifact
+        if: matrix.build-target == 'apk'
+        uses: actions/upload-artifact@v3
+        with:
+          name: argho-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+
+      - name: Upload IPA artifact
+        if: matrix.build-target == 'ios'
+        uses: actions/upload-artifact@v3
+        with:
+          name: argho-ipa
+          path: build/ios/ipa/argho.ipa
+
+      - name: Create GitHub Release
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v1
+        with:
+          files: |
+            build/app/outputs/flutter-apk/app-release.apk
+            build/ios/ipa/argho.ipa
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
