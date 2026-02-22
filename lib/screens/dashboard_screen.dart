@@ -1,10 +1,11 @@
-import 'package:flutter/material.dart';
 import 'package:fl_chart/fl_chart.dart';
+import 'package:flutter/material.dart';
+
 import '../data/mock_data.dart';
-import '../widgets/stat_card.dart';
 import '../theme/app_theme.dart';
-import 'chemical_detail_screen.dart';
 import '../widgets/chemical_card.dart';
+import '../widgets/stat_card.dart';
+import 'chemical_detail_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key});
@@ -22,7 +23,10 @@ class DashboardScreen extends StatelessWidget {
             Text('Argho'),
             Text(
               'Dashboard',
-              style: TextStyle(fontSize: 12, color: AppTheme.gray500, fontWeight: FontWeight.normal),
+              style: TextStyle(
+                  fontSize: 12,
+                  color: AppTheme.gray500,
+                  fontWeight: FontWeight.normal),
             ),
           ],
         ),
@@ -101,12 +105,15 @@ class DashboardScreen extends StatelessWidget {
                             sideTitles: SideTitles(
                               showTitles: true,
                               getTitlesWidget: (value, meta) {
-                                if (value.toInt() >= 0 && value.toInt() < monthlyUsage.length) {
+                                if (value.toInt() >= 0 &&
+                                    value.toInt() < monthlyUsage.length) {
                                   return Padding(
                                     padding: const EdgeInsets.only(top: 8),
                                     child: Text(
                                       monthlyUsage[value.toInt()].month,
-                                      style: const TextStyle(fontSize: 10, color: AppTheme.gray600),
+                                      style: const TextStyle(
+                                          fontSize: 10,
+                                          color: AppTheme.gray600),
                                     ),
                                   );
                                 }
@@ -114,9 +121,12 @@ class DashboardScreen extends StatelessWidget {
                               },
                             ),
                           ),
-                          leftTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
-                          topTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
-                          rightTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
+                          leftTitles: const AxisTitles(
+                              sideTitles: SideTitles(showTitles: false)),
+                          topTitles: const AxisTitles(
+                              sideTitles: SideTitles(showTitles: false)),
+                          rightTitles: const AxisTitles(
+                              sideTitles: SideTitles(showTitles: false)),
                         ),
                         gridData: const FlGridData(show: false),
                         borderData: FlBorderData(show: false),
@@ -131,7 +141,8 @@ class DashboardScreen extends StatelessWidget {
                                     toY: entry.value.usage,
                                     color: AppTheme.blue600,
                                     width: 16,
-                                    borderRadius: const BorderRadius.vertical(top: Radius.circular(4)),
+                                    borderRadius: const BorderRadius.vertical(
+                                        top: Radius.circular(4)),
                                   ),
                                 ],
                               ),
@@ -172,7 +183,8 @@ class DashboardScreen extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => ChemicalDetailScreen(chemical: chemical),
+                              builder: (context) =>
+                                  ChemicalDetailScreen(chemical: chemical),
                             ),
                           );
                         },

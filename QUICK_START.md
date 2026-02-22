@@ -3,6 +3,7 @@
 ## 🚀 GitHub Actions Setup - 5 Minute Checklist
 
 ### Step 1️⃣ - Create GitHub Account (2 min)
+
 ```
 1. Visit https://github.com/signup
 2. Create FREE account
@@ -10,6 +11,7 @@
 ```
 
 ### Step 2️⃣ - Create Repository (1 min)
+
 ```
 1. Click + icon → New repository
 2. Name: argho
@@ -19,6 +21,7 @@
 ```
 
 ### Step 3️⃣ - Push Your Code (2 min)
+
 ```bash
 # Open PowerShell in your project folder
 cd "c:\Users\Rashik Mahmud\Desktop\chemical inventory\flutter"
@@ -33,6 +36,7 @@ git push -u origin main
 ```
 
 ### Step 4️⃣ - Watch Builds Complete ✨
+
 ```
 1. Go to GitHub → Your repository
 2. Click "Actions" tab
@@ -41,6 +45,7 @@ git push -u origin main
 ```
 
 ### Step 5️⃣ - Download Your Apps 📥
+
 ```
 1. In Actions → Click completed workflow
 2. Scroll to "Artifacts"
@@ -54,11 +59,13 @@ git push -u origin main
 ## 📱 Install on Phones
 
 ### Android:
+
 1. Transfer `.apk` to phone
 2. Open file → Tap APK
 3. Tap "Install"
 
 ### iOS:
+
 1. Download on iPhone
 2. Use Diawi or AppHive service
 3. Follow their instructions
@@ -68,6 +75,7 @@ git push -u origin main
 ## 🔄 Future Pushes (After These 5 Steps)
 
 Every time you update code:
+
 ```bash
 git add .
 git commit -m "Updated [feature]"
@@ -91,12 +99,12 @@ Builds happen automatically! 🎉
 
 ## 🆘 Quick Troubleshooting
 
-| Problem | Solution |
-|---------|----------|
-| Build failed | Check git push was successful |
-| No Actions tab | Wait 1-2 minutes after push |
-| Can't install APK | Enable "Unknown sources" |
-| Can't find IPA | Download from Actions artifacts |
+| Problem           | Solution                        |
+| ----------------- | ------------------------------- |
+| Build failed      | Check git push was successful   |
+| No Actions tab    | Wait 1-2 minutes after push     |
+| Can't install APK | Enable "Unknown sources"        |
+| Can't find IPA    | Download from Actions artifacts |
 
 ---
 
@@ -124,6 +132,7 @@ Builds happen automatically! 🎉
 ## 🎯 Done! You're Ready! 🚀
 
 Your project is now set up for:
+
 - ✅ Automatic Android builds
 - ✅ Automatic iOS builds
 - ✅ FREE builds (forever!)

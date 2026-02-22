@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import 'screens/dashboard_screen.dart';
 import 'screens/inventory_screen.dart';
 import 'screens/predictions_screen.dart';

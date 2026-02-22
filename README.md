@@ -5,24 +5,28 @@ A mobile-optimized chemical inventory management system built with Flutter.
 ## Features
 
 ### 📱 Dashboard Screen
+
 - Quick stats overview (Total Chemicals, Low Stock, Monthly Usage)
 - Monthly usage bar chart
 - Recent chemicals list
 - Clean, minimal mobile-first design
 
 ### 📦 Inventory Screen
+
 - Full chemical inventory list
 - Search functionality
 - Filter by status (All, Safe, Low, Critical)
 - Tap to view details
 
 ### 🔮 Predictions Screen
+
 - AI-powered prediction insights
 - Upcoming chemical needs forecast
 - Confidence levels for each prediction
 - Visual progress indicators
 
 ### 📊 Chemical Detail Screen
+
 - Detailed chemical information
 - Stock level visualization
 - Purchase and usage statistics
@@ -50,9 +54,10 @@ GitHub Actions automatically builds Android APK and iOS IPA when you push code.
    - Click "Create repository"
 
 3. **Push your project to GitHub**:
+
    ```bash
    cd "c:\Users\Rashik Mahmud\Desktop\chemical inventory\flutter"
-   
+
    git init
    git add .
    git commit -m "Initial commit"
@@ -73,6 +78,7 @@ GitHub Actions automatically builds Android APK and iOS IPA when you push code.
    - Download `argho-ipa` (iOS)
 
 ### What's Included:
+
 - ✅ Automatic Android APK build
 - ✅ Automatic iOS IPA build
 - ✅ Code analysis & testing
@@ -125,6 +131,7 @@ lib/
 ## Data
 
 The app currently uses mock data to demonstrate functionality. In production, you would connect this to a backend API or local database like:
+
 - Firebase
 - SQLite
 - REST API
@@ -133,14 +140,17 @@ The app currently uses mock data to demonstrate functionality. In production, yo
 ## Customization
 
 ### Colors
+
 Edit `lib/theme/app_theme.dart` to customize the color scheme.
 
 ### Mock Data
+
 Update `lib/data/mock_data.dart` to change the sample chemicals and predictions.
 
 ## Screenshots
 
 The app features:
+
 - Bottom navigation with 3 main sections
 - Professional dashboard with charts
 - Filterable inventory list

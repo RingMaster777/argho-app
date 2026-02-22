@@ -5,11 +5,13 @@ This guide will help you set up automatic builds for Android and iOS using GitHu
 ## ⚡ Quick Start (5 minutes)
 
 ### Step 1: Create a GitHub Account
+
 - Go to https://github.com/signup
 - Sign up for a **FREE** account
 - Verify your email
 
 ### Step 2: Create a New Repository
+
 1. Click the **+** icon in the top-right corner
 2. Select **New repository**
 3. Fill in the details:
@@ -42,6 +44,7 @@ git push -u origin main
 3. Watch the builds run automatically!
 
 The workflow will:
+
 - ✅ Set up Flutter SDK
 - ✅ Download dependencies
 - ✅ Run code analysis
@@ -65,11 +68,13 @@ The workflow will:
 ### Installing on Phones:
 
 **Android (APK):**
+
 - Transfer `chemtrack.apk` to your Android phone
 - Open file manager → Tap the APK file
 - Click "Install"
 
 **iOS (IPA):**
+
 - Download on Mac/iPhone or use TestFlight
 - Or use a service like AppHive, Diawi, or Testflight
 - More details: https://docs.flutter.dev/deployment/ios
@@ -98,6 +103,7 @@ Every time you push code to GitHub:
 ```
 
 **Build Time:**
+
 - Flutter setup: ~2 minutes
 - Android APK: ~8-10 minutes
 - iOS IPA: ~15-20 minutes
@@ -108,6 +114,7 @@ Every time you push code to GitHub:
 ## 🔄 Continuous Builds
 
 After your initial setup, every time you:
+
 - 📝 Make code changes
 - 🔀 Push to GitHub
 - ✅ Submit a pull request
@@ -157,11 +164,13 @@ git push
 ## 🔐 Security Note
 
 Your code is **public** because:
+
 - ✅ Free builds require public repositories
 - ✅ Only your code is public (no secrets)
 - ✅ Great for open-source projects!
 
 If you want private repos with free builds, use:
+
 - **Codemagic** (Flutter-specific, free tier: 500 build min/month)
 - **GitHub Actions** (private repos if you have Pro account)
 
@@ -170,18 +179,22 @@ If you want private repos with free builds, use:
 ## 📱 Installing the Built Apps
 
 ### Android (APK):
+
 1. Enable "Unknown Sources" in Settings → Security
 2. Transfer `chemtrack.apk` to phone
 3. Tap to install
 4. Done! 🎉
 
 ### iOS (IPA):
+
 **Option 1: TestFlight (Apple's free testing)**
+
 1. https://testflight.apple.com
 2. Invite testers
 3. Distribute builds
 
 **Option 2: Third-party (Diawi, AppHive)**
+
 1. Upload IPA to service
 2. Share link with testers
 3. Install via Safari
@@ -191,6 +204,7 @@ If you want private repos with free builds, use:
 ## ✨ Next Steps
 
 1. **Test the app locally first:**
+
    ```bash
    flutter run
    ```
