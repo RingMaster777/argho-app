@@ -44,14 +44,14 @@ jobs:
 
       - name: Upload APK artifact
         if: matrix.build-target == 'apk'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: argho-apk
           path: build/app/outputs/flutter-apk/app-release.apk
 
       - name: Upload IPA artifact
         if: matrix.build-target == 'ios'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: argho-ipa
           path: build/ios/ipa/argho.ipa
